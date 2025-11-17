@@ -1,0 +1,231 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio | Sistema de Registro{% endblock %}
+{% block active_inicio %}active-nav{% endblock %}
+
+{% block content %}
+<div class="dashboard-wrapper py-4">
+
+    <!-- Título principal -->
+    <div class="mb-4">
+        <h1 class="dashboard-title">Dashboard Principal</h1>
+        <p class="text-muted mb-0">
+            Resumen general del sistema de registro de estudiantes
+        </p>
+    </div>
+
+    <!-- Tarjetas resumen -->
+    <div class="row g-3 mb-4">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card summary-card h-100">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h6 class="summary-title">Total de Estudiantes</h6>
+                            <p class="summary-subtitle">Registrados en el sistema</p>
+                        </div>
+                        <span class="summary-icon summary-icon-blue">
+                            <i class="bi bi-people"></i>
+                        </span>
+                    </div>
+                    <div class="summary-value">5</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card summary-card h-100">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h6 class="summary-title">Estudiantes Activos</h6>
+                            <p class="summary-subtitle">80% del total</p>
+                        </div>
+                        <span class="summary-icon summary-icon-green">
+                            <i class="bi bi-person-check"></i>
+                        </span>
+                    </div>
+                    <div class="summary-value">4</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card summary-card h-100">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h6 class="summary-title">Estudiantes Inactivos</h6>
+                            <p class="summary-subtitle">20% del total</p>
+                        </div>
+                        <span class="summary-icon summary-icon-red">
+                            <i class="bi bi-person-x"></i>
+                        </span>
+                    </div>
+                    <div class="summary-value">1</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card summary-card h-100">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <h6 class="summary-title">Grupos Totales</h6>
+                            <p class="summary-subtitle">Grupos activos</p>
+                        </div>
+                        <span class="summary-icon summary-icon-purple">
+                            <i class="bi bi-layers"></i>
+                        </span>
+                    </div>
+                    <div class="summary-value">3</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Segunda fila: Distribución por grupo + Estadísticas rápidas -->
+    <div class="row g-3 mb-4">
+        <!-- Distribución por grupo -->
+        <div class="col-12 col-lg-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-graph-up-arrow me-2 text-primary"></i>
+                        <h5 class="card-title mb-0">Distribución por Grupo</h5>
+                    </div>
+                    <p class="text-muted small">
+                        Distribución de estudiantes por cada grupo
+                    </p>
+
+                    <!-- Barras estilo Figma (simples con divs) -->
+                    <div class="group-distribution">
+                        <div class="group-row mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Grupo A-101</span>
+                                <span class="text-muted small">2 estudiantes</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                        <div class="group-row mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Grupo B-102</span>
+                                <span class="text-muted small">2 estudiantes</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" style="width: 60%;"></div>
+                            </div>
+                        </div>
+                        <div class="group-row">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Grupo C-103</span>
+                                <span class="text-muted small">1 estudiante</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Estadísticas rápidas -->
+        <div class="col-12 col-lg-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-bar-chart-fill me-2 text-purple"></i>
+                        <h5 class="card-title mb-0">Estadísticas Rápidas</h5>
+                    </div>
+                    <p class="text-muted small">
+                        Resumen de indicadores principales
+                    </p>
+
+                    <div class="quick-stat-item bg-soft-blue">
+                        <span>Total de Grupos</span>
+                        <span class="fw-semibold">3</span>
+                    </div>
+                    <div class="quick-stat-item bg-soft-green">
+                        <span>Tasa de Actividad</span>
+                        <span class="fw-semibold">80%</span>
+                    </div>
+                    <div class="quick-stat-item bg-soft-purple">
+                        <span>Promedio por Grupo</span>
+                        <span class="fw-semibold">2 estudiantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Actividad reciente -->
+    <div class="row g-3">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title mb-3">Actividad Reciente</h5>
+
+                    <ul class="list-group list-group-flush recent-activity">
+                        <!-- Ejemplo de item (luego esto será dinámico con Django) -->
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            <div class="d-flex align-items-center">
+                                <div class="activity-avatar me-3">
+                                    <i class="bi bi-person"></i>
+                                </div>
+                                <div>
+                                    <div class="fw-semibold">Juan Carlos García López</div>
+                                    <div class="text-muted small">Matrícula: EST001</div>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <div class="text-muted small mb-1">2024-01-15</div>
+                                <span class="badge bg-soft-green text-success">activo</span>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            <div class="d-flex align-items-center">
+                                <div class="activity-avatar me-3">
+                                    <i class="bi bi-person"></i>
+                                </div>
+                                <div>
+                                    <div class="fw-semibold">María Elena Martínez Rodríguez</div>
+                                    <div class="text-muted small">Matrícula: EST002</div>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <div class="text-muted small mb-1">2024-01-16</div>
+                                <span class="badge bg-soft-green text-success">activo</span>
+                            </div>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            <div class="d-flex align-items-center">
+                                <div class="activity-avatar me-3">
+                                    <i class="bi bi-person"></i>
+                                </div>
+                                <div>
+                                    <div class="fw-semibold">Ana Sofía González Pérez</div>
+                                    <div class="text-muted small">Matrícula: EST004</div>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <div class="text-muted small mb-1">2024-02-01</div>
+                                <span class="badge bg-soft-red text-danger">inactivo</span>
+                            </div>
+                        </li>
+                        <!-- ... puedes añadir más según tu captura -->
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

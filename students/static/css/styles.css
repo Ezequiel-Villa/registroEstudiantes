@@ -1,0 +1,218 @@
+/* Estilo general */
+body {
+    background-color: #f5f7fb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.main-navbar {
+    min-height: 64px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: #2563eb1a;
+    color: #2563eb;
+    font-size: 1.2rem;
+}
+
+.brand-title {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.brand-subtitle {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.nav-link {
+    border-radius: 999px;
+    padding-inline: 1rem;
+    margin-inline: 0.15rem;
+    color: #4b5563;
+}
+
+.nav-link i {
+    font-size: 0.95rem;
+}
+
+.nav-link:hover {
+    background-color: #e5edff;
+    color: #2563eb;
+}
+
+.active-nav {
+    background-color: #e5edff;
+    color: #2563eb !important;
+}
+
+/* Layout principal */
+.main-content {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+/* Dashboard */
+.dashboard-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.summary-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.summary-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.summary-subtitle {
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.summary-value {
+    margin-top: 1rem;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.summary-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.summary-icon-blue {
+    background: #e5edff;
+    color: #2563eb;
+}
+
+.summary-icon-green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.summary-icon-red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.summary-icon-purple {
+    background: #f3e8ff;
+    color: #7c3aed;
+}
+
+/* Quick stats */
+.quick-stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.bg-soft-blue {
+    background: #eff4ff;
+}
+
+.bg-soft-green {
+    background: #e1f9ed;
+}
+
+.bg-soft-purple {
+    background: #f6eeff;
+}
+
+/* Actividad reciente */
+.recent-activity .list-group-item {
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.recent-activity .list-group-item:last-child {
+    border-bottom: none;
+}
+
+.activity-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: #e5edff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge.bg-soft-green {
+    background: #dcfce7;
+}
+
+.badge.bg-soft-red {
+    background: #fee2e2;
+}
+
+/* Cards generales */
+.card {
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+/* Gestión de estudiantes */
+.btn-add-student {
+    border-radius: 999px;
+    padding-inline: 1.3rem;
+    font-weight: 500;
+}
+
+.filters-card {
+    border-radius: 18px;
+}
+
+.students-table thead th {
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+}
+
+.students-table tbody td {
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+    font-size: 0.9rem;
+}
+
+.group-pill {
+    background: #f3e8ff;
+    color: #7c3aed;
+    border-radius: 999px;
+    padding: 0.25rem 0.7rem;
+    font-size: 0.75rem;
+}
+
+.table-action {
+    font-size: 1rem;
+}
+
+/* Formulario de estudiante */
+.student-form-wrapper .card {
+    border-radius: 18px;
+}
+
+.student-form-wrapper label.form-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
